@@ -25,6 +25,11 @@ margin-top: 0;
 }
 body{
 width: 100%;
+min-height: 100vh;
+min-height: 100dvh;
+display: flex;
+justify-content: center;
+align-items: center;
 font-family: "ヒラギノ角ゴ Pro W3", Hiragino Kaku Gothic Pro," メイリオ", Meiryo, Osaka," ＭＳ Ｐゴシック", MS PGothic," sans-serif";
 background: #fff;
 color: #333;
@@ -34,7 +39,10 @@ text-align: center;
 .maintenance{
 padding: 24px 16px;
 box-sizing: border-box;
-margin-top: 30%;
+}
+.maintenance img{
+max-width: 100%;
+height: auto;
 }
 .maintenance-message{
 font-size: 22px;
